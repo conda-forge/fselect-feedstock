@@ -1,5 +1,5 @@
 context:
-  version: "0.10.4"
+  version: "0.10.5"
 
 package:
   name: fselect
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/jhspetersson/fselect/archive/${{ version }}.tar.gz
-  sha256: cbcfba22855b92363fe39722559d649f803bf7acb9a433f54d92f290df006fec
+  sha256: 6bce95ce28acbba074c36911d176c0a38b6799010653afa1abc35084bad642b0
 
 build:
   number: 0
